@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BbdaUkdv+BaNiDodwxNyIhTdlnR/kR7Jwb3AIKoveLc=",
+  "Source": "LibraryDiscovery.Api",
+  "BasePath": "_content/LibraryDiscovery.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

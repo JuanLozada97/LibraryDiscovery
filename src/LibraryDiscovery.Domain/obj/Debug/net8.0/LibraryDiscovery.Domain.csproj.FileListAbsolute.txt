@@ -1,0 +1,12 @@
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\bin\Debug\net8.0\LibraryDiscovery.Domain.deps.json
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\bin\Debug\net8.0\LibraryDiscovery.Domain.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\bin\Debug\net8.0\LibraryDiscovery.Domain.pdb
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.AssemblyInfoInputs.cache
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.AssemblyInfo.cs
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.csproj.CoreCompileInputs.cache
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\refint\LibraryDiscovery.Domain.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.pdb
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\ref\LibraryDiscovery.Domain.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Domain\obj\Debug\net8.0\LibraryDiscovery.Domain.sourcelink.json
