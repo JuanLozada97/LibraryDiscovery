@@ -8,9 +8,9 @@ C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.AssemblyInfoInputs.cache
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.AssemblyInfo.cs
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.csproj.CoreCompileInputs.cache
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.sourcelink.json
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryD.7293DD03.Up2Date
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.dll
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\refint\LibraryDiscovery.Application.dll
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.pdb
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\ref\LibraryDiscovery.Application.dll
-C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Application\obj\Debug\net8.0\LibraryDiscovery.Application.sourcelink.json

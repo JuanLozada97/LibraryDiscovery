@@ -1,4 +1,4 @@
-@LibraryDiscovery.Api_HostAddress = http://localhost:5230
+@LibraryDiscovery.Api_HostAddress = http://localhost:5017
 
 GET {{LibraryDiscovery.Api_HostAddress}}/weatherforecast/
 Accept: application/json

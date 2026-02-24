@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "nx/FI+uEgn4=",
+  "dgSpecHash": "8Yz640euIxU=",
   "success": true,
   "projectFilePath": "C:\\Users\\juand\\repos\\LibraryDiscovery\\src\\LibraryDiscovery.Application\\LibraryDiscovery.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\juand\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\juand\\.nuget\\packages\\microsoft.extensions.options\\10.0.3\\microsoft.extensions.options.10.0.3.nupkg.sha512",
+    "C:\\Users\\juand\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.3\\microsoft.extensions.primitives.10.0.3.nupkg.sha512"
+  ],
   "logs": []
 }

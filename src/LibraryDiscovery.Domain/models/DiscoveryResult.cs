@@ -1,8 +1,7 @@
 namespace LibraryDiscovery.Domain.Models;
 
 public sealed record DiscoveryResult(
-    BookCandidate? SingleMatch,
-    IReadOnlyList<BookCandidate> Candidates,
-    bool HasClearWinner,
-    ExtractedQuery? QueryInterpretation
+    BookCandidate Candidate,
+    double Score,                    
+    IReadOnlyList<string> Reasons
 );

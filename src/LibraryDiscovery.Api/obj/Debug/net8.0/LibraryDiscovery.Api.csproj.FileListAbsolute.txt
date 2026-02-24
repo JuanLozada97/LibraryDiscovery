@@ -23,6 +23,7 @@ C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.csproj.CoreCompileInputs.cache
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.sourcelink.json
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\staticwebassets.build.json
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\staticwebassets\msbuild.LibraryDiscovery.Api.Microsoft.AspNetCore.StaticWebAssets.props
@@ -37,4 +38,17 @@ C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.pdb
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.genruntimeconfig.cache
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\ref\LibraryDiscovery.Api.dll
-C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\obj\Debug\net8.0\LibraryDiscovery.Api.sourcelink.json
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Api\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll

@@ -10,9 +10,9 @@ C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\De
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.AssemblyInfoInputs.cache
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.AssemblyInfo.cs
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.sourcelink.json
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryD.8F4B5F69.Up2Date
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.dll
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\refint\LibraryDiscovery.Infrastructure.dll
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.pdb
 C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\ref\LibraryDiscovery.Infrastructure.dll
-C:\Users\juand\repos\LibraryDiscovery\src\LibraryDiscovery.Infrastructure\obj\Debug\net8.0\LibraryDiscovery.Infrastructure.sourcelink.json
